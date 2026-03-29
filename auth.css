@@ -1,0 +1,141 @@
+/* ========================================
+   AUTHENTICATION STYLES
+   ======================================== */
+.auth-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #1a56db 0%, #3b82f6 100%);
+    padding: var(--spacing-lg);
+}
+
+.auth-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-3xl);
+    width: 100%;
+    max-width: 1200px;
+    align-items: center;
+}
+
+.auth-box {
+    background-color: var(--bg-primary);
+    border-radius: var(--radius-xl);
+    padding: var(--spacing-3xl);
+    box-shadow: var(--shadow-xl);
+    animation: slideIn 0.6s ease-out;
+}
+
+.logo-section {
+    text-align: center;
+    margin-bottom: var(--spacing-2xl);
+}
+
+.logo {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, #1a56db 0%, #3b82f6 100%);
+    border-radius: var(--radius-lg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.5rem;
+    color: white;
+    margin: 0 auto var(--spacing-lg);
+    box-shadow: var(--shadow-lg);
+}
+
+.logo-section h1 {
+    color: var(--primary-color);
+    margin-bottom: var(--spacing-sm);
+}
+
+.logo-section p {
+    color: var(--text-secondary);
+    margin-bottom: 0;
+}
+
+/* ========================================
+   AUTH FORM
+   ======================================== */
+.auth-form {
+    display: none;
+}
+
+.auth-form.active {
+    display: block;
+    animation: fadeIn 0.4s ease-out;
+}
+
+.auth-form h2 {
+    color: var(--text-primary);
+    margin-bottom: var(--spacing-xl);
+    text-align: center;
+}
+
+.form-divider {
+    position: relative;
+    margin: var(--spacing-xl) 0;
+    text-align: center;
+    color: var(--text-tertiary);
+    font-size: 12px;
+}
+
+.form-divider::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background-color: var(--border-color);
+}
+
+.form-divider span {
+    position: relative;
+    background-color: var(--bg-primary);
+    padding: 0 var(--spacing-md);
+}
+
+/* ========================================
+   AUTH INFO SECTION
+   ======================================== */
+.auth-info {
+    color: var(--text-white);
+    animation: fadeIn 0.8s ease-out;
+}
+
+.auth-info h3 {
+    font-size: 2.5rem;
+    margin-bottom: var(--spacing-lg);
+    color: var(--text-white);
+}
+
+.auth-info p {
+    font-size: 1.1rem;
+    margin-bottom: var(--spacing-xl);
+    opacity: 0.95;
+}
+
+.features {
+    list-style: none;
+    padding: 0;
+}
+
+.features li {
+    margin-bottom: var(--spacing-lg);
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+    font-size: 1rem;
+}
+
+.features i {
+    color: #10b981;
+    font-size: 1.2rem;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN (DISABLED FOR DESKTOP-WEB MODE)
+   ======================================== */
